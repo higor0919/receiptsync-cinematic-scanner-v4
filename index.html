@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReceiptSync | AI Receipt Scanner — Animated Prototype v4</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar ref-nav"><div class="container"><button class="brand" id="brand" aria-label="ReceiptSync home"><span class="receipt-icon" aria-hidden="true"><svg viewBox="0 0 30 34" fill="none"><path d="M6 2 8.5 4.5 11 2 13.5 4.5 16 2 18.5 4.5 21 2 23.5 4.5 26 2V32L23.5 29.5 21 32 18.5 29.5 16 32 13.5 29.5 11 32 8.5 29.5 6 32Z" fill="currentColor"/><path d="M10 10h11M10 15h9M10 20h11M10 25h7" stroke="#302b51" stroke-width="2" stroke-linecap="round"/></svg></span><span>ReceiptSync</span></button><nav class="links" aria-label="Website navigation"><a href="https://receiptsync.net/#features" target="_blank" rel="noopener">Features</a><a href="https://receiptsync.net/#how-it-works" target="_blank" rel="noopener">How it Works</a><a href="https://receiptsync.net/#pricing" target="_blank" rel="noopener">Pricing</a><a href="https://receiptsync.net/#faq" target="_blank" rel="noopener">FAQ</a><a href="https://receiptsync.net/blog" target="_blank" rel="noopener">Blog</a><button class="nav-tool" id="freeTools">Free Tools</button></nav><div class="actions nav-actions"><span aria-label="English (United States)" class="country">🇺🇸</span><a class="btn outline" href="https://app.receiptsync.net/" target="_blank" rel="noopener">Log In to Portal</a><a class="btn" href="https://app.receiptsync.net/signup?plan=monthly" target="_blank" rel="noopener">Sign Up</a></div></div></header>
+<main id="home" class="view active">
+<div class="hero-shell reference-hero">
+  <img class="hero-photograph" alt="" aria-hidden="true" src="assets/hero-receipt-scan.png">
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container hero">
+    <section class="hero-copy">
+      <div class="eyebrow-row"><span class="receipt-icon" aria-hidden="true"><svg viewBox="0 0 30 34" fill="none"><path d="M6 2 8.5 4.5 11 2 13.5 4.5 16 2 18.5 4.5 21 2 23.5 4.5 26 2V32L23.5 29.5 21 32 18.5 29.5 16 32 13.5 29.5 11 32 8.5 29.5 6 32Z" fill="currentColor"/><path d="M10 10h11M10 15h9M10 20h11M10 25h7" stroke="#302b51" stroke-width="2" stroke-linecap="round"/></svg></span><div class="eyebrow">AI-Powered Receipt Scanner</div></div>
+      <h1>Snap. <span class="pink">Extract.</span><br>Organize.<br><span class="pink">Automatically.</span></h1>
+      <p class="sub">From Photo to Spreadsheet in Seconds</p>
+      <ul class="features"><li><div><strong>99% accurate, in 5 seconds.</strong> Vendor, date, amount,<br class="desktop-only"> tax and category, pulled automatically.</div></li><li><div><strong>Straight into Google Sheets.</strong> Real time, in your own spreadsheet. No exports, no retyping.</div></li><li><div><strong>Tax-ready records.</strong> Keep your receipts and expenses organized for tax season.</div></li></ul>
+      <a class="btn big trial-button" href="https://app.receiptsync.net/signup?plan=monthly" target="_blank" rel="noopener">Start my free trial <span aria-hidden="true">→</span></a>
+      <div class="store-badges">
+        <a class="store-badge apple-badge" href="https://apps.apple.com/us/app/receiptsync-receipt-tracker/id6756007251" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.9 12.3c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.7-1.7-3.2-1.8-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3.1-.7 1.4 0 1.8.7 3.1.6 1.3 0 2-1.1 2.8-2.2.8-1.3 1.2-2.5 1.2-2.6-.1 0-2.8-1.1-2.8-3.7ZM15.8 5.7c.7-.9 1.2-2 1.1-3.2-1 .1-2.2.7-3 1.5-.7.8-1.3 1.9-1.1 3.1 1.1.1 2.2-.6 3-1.4Z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        <a class="store-badge google-badge" href="https://play.google.com/store/apps/details?id=com.app.receipt_sync" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.7v18.6L14 12 4 2.7Zm1.7-.9 11 6.3-2.5 2.5L5.7 1.8Zm0 20.4 8.5-8.8 2.5 2.5-11 6.3Zm12.4-13.3 3.5 2c1 .6 1 1.6 0 2.2l-3.5 2-3.1-3.1 3.1-3.1Z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+      </div>
+      <div class="availability"><span aria-hidden="true">✓</span> Available on iOS and Android</div>
+    </section>
+    <section class="hero-demo">
+      <div class="rating"><span class="stars">★★★★★</span><span><strong>4.9</strong> average · 1,000+ downloads</span></div>
+      <div class="card hero-card">
+        <div class="card-head"><div class="demo-heading"><span class="receipt-icon" aria-hidden="true"><svg viewBox="0 0 30 34" fill="none"><path d="M6 2 8.5 4.5 11 2 13.5 4.5 16 2 18.5 4.5 21 2 23.5 4.5 26 2V32L23.5 29.5 21 32 18.5 29.5 16 32 13.5 29.5 11 32 8.5 29.5 6 32Z" fill="currentColor"/><path d="M10 10h11M10 15h9M10 20h11M10 25h7" stroke="#302b51" stroke-width="2" stroke-linecap="round"/></svg></span><div><h2>Try ReceiptSync</h2><p>3 free scans · No sign-up · No card</p></div></div><div class="quota home-quota" id="homeQuota" data-quota></div></div>
+        <div id="dropZone" class="drop" aria-label="Drop your receipt here">
+          <div id="dropIdle" class="drop-idle">
+            <svg class="upload-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M14 35H11a8 8 0 0 1-1-16 13 13 0 0 1 25-2 9 9 0 0 1 1 18h-3M24 38V21m-7 7 7-7 7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Drop your first receipt here</h3><p>JPG, PNG or WebP · up to 10 MB</p>
+            <button class="btn big choose-button" id="choose">Choose receipt</button>
+            <input class="sr-only" type="file" id="file" accept="image/jpeg,image/png,image/webp">
+            <button id="sample" class="sample-link">Try a sample receipt</button>
+          </div>
+          
+<div id="scanState" class="scan-state motion-state" hidden role="status" aria-live="polite">
+  <div id="scanProcessing" class="scan-processing">
+    <div class="scan-stage scan-stage-v4" aria-hidden="true"><div class="stage-grid"></div><div id="liveReceipt" style="display:contents"></div><div class="scan-beam"></div><div class="scan-glint"></div><div class="scan-particles"><i></i><i></i><i></i><i></i></div></div>
+    <div class="scan-label"><div class="motion-icon scan-motion" id="scanMotion" aria-hidden="true"><div class="lottie-host" id="scanLottieHost"></div><svg class="motion-fallback" viewBox="0 0 100 100" fill="none"><rect x="32" y="22" width="36" height="56" rx="7" fill="#f9f4ff"/><path d="M39 36h22M39 45h22M39 54h22M39 63h12" stroke="#7e60a9" stroke-width="4" stroke-linecap="round"/><path d="M16 35V18h17m34 0h17v17m0 30v17H67m-34 0H16V65" stroke="#c5a4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect class="mini-sweep" x="23" y="48" width="54" height="5" rx="2.5" fill="#ff3b9d"/></svg></div><h3 id="scanTitle">Scanning your receipt…</h3></div>
+    <p id="scanDescription">Getting your receipt ready for extraction.</p><div class="scan-progress v4-progress" aria-hidden="true"><i></i></div><p class="scan-note">Simulated AI processing · no receipt is uploaded</p>
+  </div>
+  <div id="scanComplete" class="scan-complete" hidden><div class="motion-icon success-motion" id="successMotion" aria-hidden="true"><div class="lottie-host" id="successLottieHost"></div><svg class="motion-fallback" viewBox="0 0 100 100" fill="none"><circle class="success-pulse" cx="50" cy="50" r="45" fill="#48e595" opacity=".12"/><circle cx="50" cy="50" r="38" fill="#174f3b" stroke="#48e595" stroke-width="3"/><path class="draw-check" d="m29 50 15 15 28-29" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Receipt scan complete!</h3><p>Your extracted receipt details are ready.</p><span class="completion-note">Opening your results…</span></div>
+</div>
+
+        </div>
+        <div id="homeError" class="error" role="alert"></div>
+      </div>
+    </section>
+  </div>
+</div>
+<section class="stats ref-stats"><div class="container statgrid"><div><strong>&lt;30 sec</strong><span>Setup time</span></div><div><strong>99%+</strong><span>AI Accuracy</span></div><div><strong>5 sec</strong><span>Per receipt</span></div><div><strong>10hrs+</strong><span>Saved monthly</span></div></div></section>
+</main>
+<main id="loading" class="view"><div class="container loader"><div><span class="spin" aria-hidden="true"></span><h2>Extracting receipt data…</h2><p id="loadingText">Reading merchant, date, amount and tax</p><p class="small" style="margin-top:14px">Simulated processing — no OCR request is sent</p></div></div></main>
+
+<main id="result" class="view"><div class="container workspace">
+  <div class="back-row"><button class="btn link" id="back">← Back to website</button><span class="small" style="color:var(--muted)">ReceiptSync Free Scanner · No account needed</span></div>
+  <div class="heading"><div><div class="success">✓ Scan complete (demo)</div><h1>Your receipt is ready.</h1><p>Review and edit the extracted details.</p></div><div class="quota" data-quota></div></div>
+  <div class="notice" id="resultNotice">This is an illustrative receipt extraction. No actual OCR has been performed.</div>
+  <div class="result-grid">
+    <section class="card"><div class="card-head"><h3>Original receipt</h3><span class="small" style="color:var(--muted)">Preview</span></div><div class="receipt-stage" id="receiptPreview"></div><p class="file-caption" id="filename"></p></section>
+    <section class="card"><div class="card-head"><h3>Extracted receipt details</h3><span class="status ok">✓ Editable</span></div>
+      <div class="fields" id="fields">
+        <div class="field"><label for="merchant">Merchant</label><input id="merchant"></div>
+        <div class="field"><label for="date">Date</label><input type="date" id="date"></div>
+        <div class="field"><label for="amount">Total amount</label><input id="amount"></div>
+        <div class="field"><label for="tax">Tax</label><input id="tax"></div>
+        <div class="field"><label for="category">Category</label><input id="category"></div>
+        <div class="field"><label for="currency">Currency</label><input id="currency"></div>
+      </div>
+      <div class="divider"></div>
+      <div class="card-head" style="margin-bottom:12px"><div><h3>Spreadsheet preview</h3><p style="margin-top:4px">A preview of how your receipt could appear in Google Sheets.</p></div></div>
+      <div class="sheet"><div class="sheet-title"><strong>▦ &nbsp; Receipt expenses</strong><span>Preview only · not connected</span></div><table><thead><tr><th>Merchant</th><th>Date</th><th>Total</th><th>Tax</th><th>Category</th></tr></thead><tbody><tr id="sheetrow"></tr></tbody></table></div>
+      <div class="actions" style="margin-top:16px"><button class="btn outline" id="copy">Copy receipt data</button><span id="copyStatus" class="small" role="status"></span></div>
+    </section>
+  </div>
+  <section class="cta-panel" id="resultCTA">
+    <div><h2 id="ctaTitle">You're ready to scan more.</h2><p id="ctaDescription">Save this receipt and sync every future receipt into Google Sheets with ReceiptSync.</p></div>
+    <div class="actions"><button class="btn outline" id="another">Scan another</button><div><a class="btn big" href="https://app.receiptsync.net/signup?plan=monthly" target="_blank" rel="noopener">Start my 14-day free trial →</a><span class="fineprint">Existing signup and trial terms apply.</span></div></div>
+  </section>
+</div></main>
+
+
+<footer class="prototype demo-footer"><div class="container"><span><strong>Prototype v4 · Enhanced receipt animation</strong> — No real OCR or uploads. Test with sample data.</span><div class="demo-controls"><button class="btn outline" id="testScan">Simulate a real scan</button> <button class="btn outline" id="reset">Reset demo</button></div></div></footer>
+<div class="overlay" id="gate" hidden><section class="card modal" role="dialog" aria-modal="true" aria-labelledby="gateTitle" tabindex="-1"><button class="close" id="closeGate" aria-label="Close">×</button><div class="modal-icon">✓</div><h2 id="gateTitle">You’ve used all 3 free scans.</h2><p>You've seen what ReceiptSync can do. Start a 14-day free trial to keep scanning, save your receipts, and sync them automatically to Google Sheets.</p><a class="btn big" href="https://app.receiptsync.net/signup?plan=monthly" target="_blank" rel="noopener">Start my 14-day free trial →</a><button class="btn link" id="keepViewing">Keep viewing my results</button><p class="small" style="margin:8px 0 0">Existing signup and trial terms apply.</p></section></div>
+
+<template id="samplePaper"><div class="receipt-paper"><h3>The Corner Café</h3><div class="paper-center">123 Maple St. · Riverton<br>January 1, 2027</div><hr><div class="receipt-line"><span>Latte</span><span>5.50</span></div><div class="receipt-line"><span>Avocado toast</span><span>14.00</span></div><div class="receipt-line"><span>Muffin</span><span>2.77</span></div><hr><div class="receipt-line"><span>Subtotal</span><span>22.27</span></div><div class="receipt-line"><span>Tax (10%)</span><span>2.23</span></div><div class="receipt-line receipt-total"><span>TOTAL</span><span>$24.50</span></div><hr><div class="paper-center">THANK YOU!</div></div></template>
+
+<script id="lottiePlayerRuntime" async src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="assets/animation-data.js"></script>
+<script src="scanner.js"></script>
+</body>
+</html>
